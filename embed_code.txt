@@ -1,0 +1,9 @@
+Video URL:
+https://toradora728.github.io/player/?list=https://raw.githubusercontent.com/toradora728/db46675d35f132d1/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://toradora728.github.io/player/?list=https://raw.githubusercontent.com/toradora728/db46675d35f132d1/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Signs & Songs@EMBER): https://user-images.dizzyhost.tech/subtitles/b1acf7a464c06a64002cb23645d5f84f.ass
+  - eng (Dialogue@EMBER): https://user-images.dizzyhost.tech/subtitles/eb456866a9d388d0ef9b535f024ed461.ass
